@@ -31,8 +31,8 @@
   },
   "scripts": {
     "test": "cross-env NODE_ENV=\"production\" vitest",
-    "lint": "oxlint src",
-    "build": "tsc",
+    "lint": "oxlint --type-check src",
+    "build": "tsrs",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
     "ci:version": "changeset version",
@@ -62,7 +62,6 @@
     "remark-comment": "^1.0.0",
     "remark-parse": "^11.0.0",
     "remark-rehype": "^11.1.2",
-    "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   }
 }
