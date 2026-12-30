@@ -1,5 +1,11 @@
 # rehype-custom-toc
 
+## 1.1.13
+
+### Patch Changes
+
+- [#201](https://github.com/Robot-Inventor/rehype-custom-toc/pull/201) [`d6744de`](https://github.com/Robot-Inventor/rehype-custom-toc/commit/d6744deec6b204d260bf87b38868560260532846) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency unified to ^11.0.6
+
 ## 1.1.12
 
 ### Patch Changes
