@@ -43,7 +43,7 @@
     "hast-util-from-html": "^2.1.0",
     "hast-util-to-html": "^9.0.7",
     "hast-util-to-text": "^4.0.5",
-    "hastscript": "^9.0.3",
+    "hastscript": "^9.1.0",
     "unified": "^11.0.6",
     "unist-util-visit": "^5.2.0",
     "unist-util-visit-parents": "^6.1.0"
