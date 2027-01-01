@@ -1,5 +1,11 @@
 # rehype-custom-toc
 
+## 1.1.14
+
+### Patch Changes
+
+- [#205](https://github.com/Robot-Inventor/rehype-custom-toc/pull/205) [`40fe1e9`](https://github.com/Robot-Inventor/rehype-custom-toc/commit/40fe1e91fbac7d5a2ebc61ec4a500581348841e2) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency hastscript to ^9.1.0
+
 ## 1.1.13
 
 ### Patch Changes
